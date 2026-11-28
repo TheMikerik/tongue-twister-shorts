@@ -1,0 +1,6 @@
+{
+  "_comment": "Optional settings for your characters. Pixel values are in the size of your character images. See .claude/skills/tongue-twister-shorts/references/characters.md and costumes.md.",
+  "face": {},
+  "keep": {},
+  "clear": {}
+}
